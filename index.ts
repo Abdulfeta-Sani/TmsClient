@@ -51,4 +51,4 @@ const lab: AssessmentItem = {
 console.log(`Quiz grade: ${calculateGrade(quiz)}%`); // 80
 console.log(`Lab grade: ${calculateGrade(lab)}%`); // 87
 
-quiz.id = "QUIZ-999"; // Error: Cannot assign to 'id' because it is a read-only property.
+// quiz.id = "QUIZ-999"; // Error: Cannot assign to 'id' because it is a read-only property.
