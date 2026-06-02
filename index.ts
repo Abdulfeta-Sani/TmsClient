@@ -3,6 +3,7 @@ import { Student } from "./models/student.model";
 import { isStudent } from "./models/student.model";
 import { parseStudent } from "./models/student.model";
 import { AssessmentItem, calculateGrade } from "./models/assessment.model";
+import { CourseStatus, describeCourse } from "./models/course.model";
 
 // const student: Student = {
 //   id: "STU-001",
@@ -52,3 +53,11 @@ console.log(`Quiz grade: ${calculateGrade(quiz)}%`); // 80
 console.log(`Lab grade: ${calculateGrade(lab)}%`); // 87
 
 // quiz.id = "QUIZ-999"; // Error: Cannot assign to 'id' because it is a read-only property.
+
+const webDev: CourseStatus = {
+  status: "ACTIVE",
+  enrolledCount: 28,
+  startDate: Temporal.PlainDate.from("2026-09-01"),
+};
+console.log(describeCourse(webDev));
+// Should print something like: Active with 28 students since 2026-09-01
